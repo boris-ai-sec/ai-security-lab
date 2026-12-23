@@ -79,6 +79,14 @@ See [Lab objectives and status vocabulary](LAB_OBJECTIVES.md) and [requirements 
 
 Each package defines its own evidence basis, validation status, and limitations. Package-level wording takes precedence over any short repository summary.
 
+## Collaborative research — review candidate
+
+**T4 — Agent Authorization & Execution Evidence** is a collaborative security research pilot connecting declaration checks, runtime authorization and independently observed downstream effects. Boris Abuzov serves as technical integrator and test contract owner.
+
+Start with the [T4 test contract review candidate and discussion](https://github.com/boris-ai-sec/ai-security-lab/pull/11), then inspect the [version-pinned technical review findings and evidence](https://github.com/boris-ai-sec/ai-security-lab/pull/11#issuecomment-7188945103) and [ARC-side research and coordination](https://github.com/suirindo/agent-role-contracts/issues/117).
+
+**Joint experimental status** — `NOT_FROZEN / LAB_NOT_AUTHORIZED / ERP_NOT_RUN`. The joint contract is not frozen, an integrated laboratory run is not authorized, and no joint ERP execution result has been established.
+
 ## Earlier adversarial evaluation work
 
 [Early Garak and Promptfoo laboratory work](labs/early-adversarial-testing/) retains bounded historical evidence of automated prompt-injection probing and local-model evaluation. It documents an earlier stage in the progression toward the RAG, agent-control, runtime-evidence, and execution-security work above. Results apply only to the recorded test conditions.
@@ -137,4 +145,4 @@ Versioned release notes are maintained under [`docs/`](docs/), including the bou
 
 This is an active laboratory repository with retained historical material and newer governed public evidence packages. No GitHub Release or production tag is implied by a package being present in the repository.
 
-Author: **Boris Abuzov — AI Systems Security & Governance Consultant** · [Website](https://borisabuzov.com) · [GitHub](https://github.com/boris-ai-sec)
+Author: **Boris Abuzov — AI Systems Security & Technical Assurance Consultant** · [Website](https://borisabuzov.com) · [GitHub](https://github.com/boris-ai-sec)
